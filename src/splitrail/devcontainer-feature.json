@@ -1,0 +1,10 @@
+{
+  "id": "splitrail",
+  "version": "1.0.0",
+  "name": "Splitrail",
+  "description": "Installs the Splitrail CLI from the latest GitHub release.",
+  "documentationURL": "https://github.com/iiroan/devcontainer-splitrail",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}
